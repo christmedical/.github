@@ -2,10 +2,7 @@
 
 The chart a church clinic team carries to Belize. Medical care and spiritual care in the same visit.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="clinic-day-dark.png">
-  <img alt="A clinic day: secretary, nurse, doctor, and pastor around one shared record, with a patient walking the clinic path. One record for medical care and spiritual care." src="clinic-day.png" width="280" align="left">
-</picture>
+<img alt="A clinic day: secretary, nurse, doctor, and pastor around one shared record, with a patient walking the clinic path. One record for medical care and spiritual care." src="clinic-day.png" width="280" align="left">
 
 *Personal project for a short-term church clinic. Not a hospital product.*
 
