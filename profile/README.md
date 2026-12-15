@@ -2,7 +2,7 @@
 
 The chart a church clinic team carries to Belize. Medical care and spiritual care in the same visit.
 
-<img alt="A clinic day in Belize: secretary, nurse, doctor, and pastor, with a patient walking the clinic path. One record for medical care and spiritual care." src="clinic-day.png" width="240" align="left">
+<img alt="A clinic day: secretary, nurse, doctor, and pastor around one shared record, with a patient walking the clinic path. One record for medical care and spiritual care." src="clinic-day.png" width="280" align="left">
 
 *Personal project for a short-term church clinic. Not a hospital product.*
 
@@ -24,7 +24,7 @@ Made for short-term mission clinics, starting with a team serving in Belize. Pap
 |---|---|
 | History and allergies, vitals, the reason for the visit, a diagnosis, and a plan for care | Whether a patient has heard the gospel, whether they have shown hope or interest, and notes on spiritual care |
 
-<img alt="How a patient moves through the clinic: check-in, vitals, exam, medications, spiritual care, and discharge." src="https://raw.githubusercontent.com/christmedical/christmedical.com/main/docs/design/usage-journey.svg" width="100%">
+<img alt="How a patient moves through the clinic: registration, nurse, doctor, pharmacy, then follow-up and prayer and discharge, with the app screen used at each step." src="patient-journey.png" width="100%">
 
 Coming next: check-in, medications, and prayer and follow-up.
 
@@ -38,7 +38,7 @@ Other repos in this org are the 2016 prototype.
 
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="architecture-dark.png">
-    <img alt="Christ Medical architecture" src="architecture-light.png" width="100%">
+    <img alt="Christ Medical architecture as a metro map: tablets reach Next.js on Vercel, the ASP.NET Core API and PostgreSQL online, or the field hub over the clinic LAN offline, and the hub sends a nightly backup to PostgreSQL." src="architecture-light.png" width="100%">
   </picture>
 
 <p align="center">
